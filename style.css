@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    height: 100vh;
+}
+
+/* LEFT */
+.left {
+    width: 40%;
+    padding: 20px;
+    border-right: 1px solid #ccc;
+}
+
+.left p {
+    color: gray;
+    font-size: 14px;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0;
+}
+
+.task-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.actions span {
+    margin-left: 10px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+/* RIGHT */
+.right {
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+textarea {
+    width: 60%;
+    font-size: 18px;
+    padding: 10px;
+}
